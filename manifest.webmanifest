@@ -1,0 +1,21 @@
+{
+  "name": "Why Airlines Board Planes in the Slowest Way Possible (Live ",
+  "short_name": "Why Airlines Board Plane",
+  "description": "Race 144 passengers across 24 rows in Back-to-Front, Random, and Steffen Optimal boarding order.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F172A",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
