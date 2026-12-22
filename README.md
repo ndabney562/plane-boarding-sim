@@ -1,5 +1,7 @@
 # Plane Boarding Simulator
 
+[![Screenshot of the boarding simulator](docs/screenshot.png)](https://ndabney562.github.io/plane-boarding-sim/)
+
 **Live Demo:** [ndabney562.github.io/plane-boarding-sim](https://ndabney562.github.io/plane-boarding-sim/)
 
 An interactive 144-passenger single-aisle airplane boarding simulator built with zero external dependencies in HTML5 Canvas and vanilla JavaScript. Compare classic airline boarding strategies side-by-side and watch aisle congestion, overhead-bin stowage delays, and seat-shuffle bottlenecks unfold in real time.
