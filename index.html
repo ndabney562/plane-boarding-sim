@@ -438,7 +438,8 @@ function render(idx) {
 }
 
 function loop(now) {
-  const dt = Math.min(0.1, (now - lastTs) / 1000);
+  // the first frame can be stamped earlier than lastTs; never step backwards
+  const dt = Math.max(0, Math.min(0.1, (now - lastTs) / 1000));
   lastTs = now;
   if (playing) {
     simTick += dt * 130 * speed;
