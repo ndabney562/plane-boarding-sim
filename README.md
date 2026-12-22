@@ -4,6 +4,10 @@
 
 An interactive 144-passenger single-aisle airplane boarding simulator built with zero external dependencies in HTML5 Canvas and vanilla JavaScript. Compare classic airline boarding strategies side-by-side and watch aisle congestion, overhead-bin stowage delays, and seat-shuffle bottlenecks unfold in real time.
 
+## In plain English
+
+Watch 144 cartoon passengers board a plane three different ways and see which is fastest.
+
 ## Strategies Compared
 - **Back-to-Front:** Traditional zone boarding (often slower due to clustered aisle congestion).
 - **Random:** Unordered boarding baseline.
